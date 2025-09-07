@@ -1,0 +1,935 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Decorait</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-4Q6Gf2aSP4eDXB8Miphtr37CMZZQ5oXLH2yaXMJ2w8e2ZtHTl7GptT4jmndRuHDT"
+      crossorigin="anonymous"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="icon" href="Images/fabicon.png" type="image/png" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- +++++=======================================
+       Header section
+    =======================================+++++ -->
+
+    <section class="Header-section">
+      <!-- Navbar -->
+      <nav class="navbar navbar1 navbar-expand navbar-light px-4 fixed-top">
+        <div class="container-fluid">
+          <!-- Mobile Menu Button -->
+          <button class="btn d-lg-none" onclick="openMenu()">
+            <i class="fas fa-bars"></i>
+          </button>
+
+          <!-- Logo -->
+          <a class="navbar-brand d-flex align-items-center" href="index.html">
+            <img
+              src="Images/logo.svg"
+              alt="Logo"
+              class="img-fluid"
+              style="width: 168px"
+            />
+          </a>
+
+          <!-- Center Nav Links (desktop only) -->
+          <div class="collapse navbar-collapse d-flex justify-content-center">
+            <ul class="navbar-nav d-none d-lg-flex text-uppercase">
+              <li class="nav-item">
+                <a
+                  class="nav-link text-white pe-3"
+                  href="retail-with-decorait.html"
+                  >Decorait TRADE
+                </a>
+                <ul class="submenu">
+                  <li><a href="retail-with-decorait.html">For Retailers</a></li>
+                  <hr class="text-white" />
+                  <li><a href="#">For Distributors</a></li>
+                </ul>
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link text-white pe-3"
+                  href="for-interiordesigners.html"
+                  >Decorait PRO</a
+                >
+                <ul class="submenu">
+                  <li><a href="for-interiordesigners.html">For Brands</a></li>
+                  <hr class="text-white" />
+                  <li>
+                    <a href="for-interiordesigners.html"
+                      >For Interior Designers</a
+                    >
+                  </li>
+                  <hr class="text-white" />
+                  <li>
+                    <a href="for-interiordesigners.html">For Customers</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-white pe-3" href="privacy-policy.html"
+                  >Pricing
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-white pe-3" href="register-client.html"
+                  >Register Now</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Right Icons -->
+          <div class="nav-icons d-flex align-items-center gap-4">
+            <button class="btn text-capitalize text-white d-none d-xl-block">
+              start free trial
+            </button>
+            <img
+              src="Images/searchicon.svg"
+              onclick="openSearchModal()"
+              alt=""
+            />
+            <div class="modal" id="searchModal">
+              <div class="modal-content z-3">
+                <input type="text" placeholder="What are you loking for?" />
+                <button class="close-btn" onclick="closeSearchModal()">
+                  <img src="Images/icon-cancel.svg" alt="" />
+                </button>
+              </div>
+            </div>
+            <img src="Images/account.svg" alt="" />
+          </div>
+        </div>
+      </nav>
+
+      <!-- Side Menu (for tablet & mobile) -->
+      <div id="sideMenu">
+        <div class="d-flex justify-content-between align-items-center">
+          <p
+            class="text-capitalize fw-normal fs-4 pb-3"
+            style="border-bottom: 1px solid #ddd; width: 100%; color: white"
+          >
+            <img
+              src="Images/profile.jpeg"
+              class="img-fluid"
+              style="border-radius: 50%; width: 10%; margin-left: 13px"
+              alt=""
+            />
+            Log in
+          </p>
+          <a href="#" onclick="closeMenu()" class="close"
+            ><i class="fa-solid fa-xmark" style="font-size: 25px"></i
+          ></a>
+        </div>
+        <a href="retail-with-decorait.html" class="text-uppercase"
+          >Decorait TRADE
+        </a>
+        <a href="for-interiordesigners.html" class="text-uppercase"
+          >Decorait PRO
+        </a>
+        <a href="privacy-policy.html" class="text-uppercase">Pricing</a>
+        <a href="register-client.html" class="text-uppercase"> Register Now</a>
+      </div>
+
+      <!-- Overlay -->
+      <div class="overlay" id="overlay" onclick="closeMenu()"></div>
+    </section>
+
+    <!-- +++++=======================================
+       For Retailers page 
+    =======================================+++++ -->
+
+    <!-- +++++=======================================
+       Hero section
+    =======================================+++++ -->
+    <section class="hero-video">
+      <video
+        src="Images/retail-with-decorait-page/hero-section/DecoraitTRADE_+H3-Banner-Final-Video.mp4"
+        loop
+        controls
+        autoplay
+        muted
+      ></video>
+    </section>
+
+    <!-- +++++=======================================
+       cart section
+    =======================================+++++ -->
+
+    <section class="cart-main">
+      <div class="main-heading">
+        <h2>
+          An end-to-end solution for Furniture & Decor Retailers, powered
+          by<span>AI</span>
+        </h2>
+        <p>
+          Ready to build your online store? Decorait offers the unique
+          combination of an all-inclusive platform that manages your customers’
+          journey from discovery to ordering, with the convenience of AI-powered
+          dynamic digital content.
+        </p>
+      </div>
+      <div class="container-fluid my-5">
+        <div class="row g-3 g-lg-5">
+          <div class="col-6 col-lg-4">
+            <div class="custom-card text-start">
+              <img
+                src="Images/retail-with-decorait-page/cart-section/1.png"
+                class="w-100 h-auto img-fluid"
+                alt="Icon"
+              />
+              <h5>eCommerce Store</h5>
+              <div class="cart-scroll">
+                <p>
+                  Decorait helps you create your fit-for-purpose online store
+                  that's capable of listing products ranging from standard to
+                  bespoke. The Decorait user experience is pre- designed, with
+                  attention to detail on key product attributes important to
+                  buyers of furniture & decor.
+                </p>
+                <p>No add-ons required!</p>
+                <p>
+                  Improve sales conversions with SEO optimised META data &
+                  integrated smart visual search features that boost up your
+                  website on search platforms such as Google.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-6 col-lg-4">
+            <div class="custom-card text-start">
+              <img
+                src="Images/retail-with-decorait-page/cart-section/2.png"
+                alt="Icon"
+              />
+              <h5>Product Info</h5>
+              <div class="cart-scroll">
+                <p>
+                  Spend your time effectively & Sell from Day 1! Simply browse &
+                  select brands from Decorait’s extensive digital database and
+                  with a single click, onboard a readymade catalogue with
+                  thousands of products. Each product is curated for its design
+                  attributes - the platform allows for personalised product
+                  filtering based on style preferences. SEO-optimised content,
+                  product descriptions, and high-quality images are approved and
+                  obtained directly from the brands so you can be assured that
+                  the content is authentic.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-6 col-lg-4">
+            <div class="custom-card text-start">
+              <img
+                src="Images/retail-with-decorait-page/cart-section/3.png"
+                class="mb-5"
+                alt="Icon"
+              />
+              <h5>Powerful Backend</h5>
+              <div class="cart-scroll">
+                <p>Powerful Backend to Operate your Custom Online Store.</p>
+                <p>
+                  The eCommerce website is well-integrated with inbuilt APIs to
+                  a powerful backend. Once the product data is onboarded, use
+                  smart tools to manage the listing of multiple products from
+                  any brand on your custom online store. Let your business model
+                  determine what you sell when. Powered by Decorait’s AI-engine,
+                  information is constantly refreshed & kept up-to-date with
+                  smart bell notifications for you to remain on top of things!.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-6 col-lg-4">
+            <div class="custom-card text-start">
+              <img
+                src="Images/retail-with-decorait-page/cart-section/4.png"
+                class="mb-5"
+                alt="Icon"
+              />
+              <h5>Retail Management</h5>
+              <div class="cart-scroll">
+                <p>Retail Management To Keep Information Up To Date</p>
+                <p>
+                  Gain access to a B2B ecommerce pipeline, already integrated
+                  with trade suppliers and stock feeds. And yet, have total
+                  control over your own store’s product pricing, inventory, and
+                  promotions. Select products to include in your store/
+                  catalogue from your portfolio of listed brands.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-6 col-lg-4">
+            <div class="custom-card text-start">
+              <img
+                src="Images/retail-with-decorait-page/cart-section/5.png"
+                class="mb-5"
+                alt="Icon"
+              />
+              <h5>Décor Ecosystem</h5>
+              <div class="cart-scroll">
+                <p>
+                  Multi-user SAAS Platform: Brands, Retailers, Interior
+                  Designers & Customers
+                </p>
+                <p>
+                  Be part of a larger ecosystem in the industry built with the
+                  objective of collaboratively procuring Furniture & Decor
+                  products in a B2B marketplace. Decorait’s platform is built to
+                  facilitate B2B trading, price negotiation cycles, and bidding
+                  in a competitive landscape. Expand your reach as new B2B
+                  clients from homeowners to hospitality & real estate sectors,
+                  and interior designers discover your brand on our platform.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-6 col-lg-4">
+            <div class="custom-card text-start">
+              <img
+                src="Images/retail-with-decorait-page/cart-section/6.png"
+                alt="Icon"
+              />
+              <h5>Order Management</h5>
+              <div class="cart-scroll">
+                <p>
+                  Manage payments, fulfil, track and deliver products all from a
+                  single place that’s well integrated with the database.
+                </p>
+                <p>
+                  Auto-generated email notifications to manage and exceed
+                  customer expectations.
+                </p>
+                <p>
+                  A separate order management system to manage B2C in-store
+                  sales & another which links to B2B orders via our Decorait PRO
+                  channel. Both systems in one convenient location on a
+                  centralised and efficient platform.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- +++++=======================================
+       about_project1 section
+    =======================================+++++ -->
+
+    <section class="about_project1">
+      <div class="about_project justify-content-start">
+        <div class="about-box">
+          <div class="about-text">
+            <div class="paragrap-large">
+              <h2>Tap into a New Revenue Stream for your B2B Sales</h2>
+            </div>
+            <div class="discription-pra">
+              <p>
+                When you sign up with Decorait, you’ll also get access to an
+                audience of <span class="dots d-lg-none">...</span
+                ><span class="more more-text d-lg-inline">
+                  B2B clients and a buzzing community of interior designers
+                  serving the hospitality sector, healthcare facilities, large
+                  office spaces, and more. The collaborative Decorait SAAS
+                  ecosystem helps retailers service this segment for both
+                  contract as well as standard furniture products.</span
+                >
+                <span
+                  class="readBtn read-more-button d-lg-none"
+                  onclick="toggleText(this)"
+                  >Read More</span
+                >
+              </p>
+            </div>
+            <div class="about-btn">
+              <button class="btn">Learn More</button>
+              <button class="btn">Start trial</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="frame_content" id="frame_content">
+          <img
+            src="Images/retail-with-decorait-page/b2b.jpg"
+            class="w-100 h-100 img-fluid"
+            alt=""
+          />
+        </div>
+        <div class="mobile-title">
+          <h2>Tap into a New Revenue Stream for your B2B Sales</h2>
+        </div>
+      </div>
+    </section>
+
+    <!-- ++++=====================+++
+          Trusted by companies section 
+    ++++=====================+++ -->
+
+    <section
+      class="our-companies pt-5"
+      style="
+        border-top: 1px solid rgba(211, 201, 201, 0.395);
+        border-bottom: 1px solid rgba(211, 201, 201, 0.395);
+        width: 95%;
+        margin: auto;
+      "
+    >
+      <div class="our-heading">
+        <h2>Trusted by <strong>companies </strong></h2>
+        <p>
+          We’re trusted by industry leading brands as well as new and upcoming
+          names. As part of the network, you’ll be able to list from thousands
+          of products already available on Decorait, and reach your target
+          audience effectively.
+        </p>
+      </div>
+
+      <div class="logo-slider-wrapper">
+        <div class="logo-slider-track">
+          <!-- Logos repeated twice for seamless looping -->
+          <img src="Images/our-companies/1.png" alt="Logo" />
+          <img src="Images/our-companies/2.png" alt="Logo" />
+          <img src="Images/our-companies/3.png" alt="Logo" />
+          <img src="Images/our-companies/4.png" alt="Logo" />
+          <img src="Images/our-companies/5.png" alt="Logo" />
+
+          <img src="Images/our-companies/1.png" alt="Logo" />
+          <img src="Images/our-companies/2.png" alt="Logo" />
+          <img src="Images/our-companies/3.png" alt="Logo" />
+          <img src="Images/our-companies/4.png" alt="Logo" />
+          <img src="Images/our-companies/5.png" alt="Logo" />
+          <img src="Images/our-companies/1.png" alt="Logo" />
+          <img src="Images/our-companies/3.png" alt="Logo" />
+
+          <img src="Images/our-companies/4.png" alt="Logo" />
+          <img src="Images/our-companies/5.png" alt="Logo" />
+          <img src="Images/our-companies/1.png" alt="Logo" />
+          <img src="Images/our-companies/3.png" alt="Logo" />
+          <img src="Images/our-companies/4.png" alt="Logo" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ++++=====================+++ 
+     Scalable Pricing Plans section
+    ++++=====================+++ -->
+
+    <section class="pricing-plan">
+      <div class="our-heading">
+        <h2><strong> Scalable</strong> Pricing Plans</h2>
+        <p>
+          Our flexible pricing plans are designed to grow with your business.
+          Whether you're a small retailer or a large enterprise, we have a plan
+          that fits your needs and budget.
+        </p>
+      </div>
+      <div class="row text-center">
+        <!-- Basic Plan -->
+        <div class="col-md-6 col-lg-3 mb-4">
+          <div class="pricing-card">
+            <h5 class="plan-title">Basic Plan</h5>
+            <h2 class="price">£349</h2>
+            <p class="duration">per month<br />(When billed annually)</p>
+            <p>
+              A great starting point with SEO ready content, updated catalogues,
+              and a seamless customer experience. Start selling from day 1.
+            </p>
+            <a href="#" class="btn btn-outline-light w-100"
+              >Select Basic Plan</a
+            >
+            <a href="#" class="start-trial">Start Free Trial</a>
+          </div>
+        </div>
+
+        <!-- Core Plan -->
+        <div class="col-md-6 col-lg-3 mb-4">
+          <div class="pricing-card">
+            <h5 class="plan-title">Core Plan</h5>
+            <h2 class="price">£999</h2>
+            <p class="duration">per month<br />(When billed annually)</p>
+            <p>
+              A great upgrade from the basic plan. Expand your catalog to
+              multiple brands. Get all the benefits of the basic plan and
+              more...
+            </p>
+            <a href="#" class="btn btn-outline-light w-100">Select Core Plan</a>
+            <a href="#" class="start-trial">Start Free Trial</a>
+          </div>
+        </div>
+
+        <!-- Premium Plan -->
+        <div class="col-md-6 col-lg-3 mb-4">
+          <div class="pricing-card">
+            <h5 class="plan-title">Premium Plan</h5>
+            <img
+              src="Images/pricing_plan/fabicon.png"
+              class="plan-icon"
+              alt="icon"
+            />
+            <h6>Let’s Talk!</h6>
+            <p>
+              Power with access to premium brands, and wider selection of
+              made-to-order products. Get all the benefits of the core plan and
+              more...
+            </p>
+            <a href="#" class="btn btn-outline-light w-100">Contact Us</a>
+            <a href="#" class="start-trial">Start Free Trial</a>
+          </div>
+        </div>
+
+        <!-- Unlimited Plan -->
+        <div class="col-md-6 col-lg-3 mb-4">
+          <div class="pricing-card featured">
+            <h5 class="plan-title">Unlimited Plan</h5>
+            <img
+              src="Images/pricing_plan/fabicon.png"
+              class="plan-icon"
+              alt="icon"
+            />
+            <h6>Let’s Explore!</h6>
+            <p>
+              Perfect for retailers ready to scale to the next level, with full
+              range of brands and products. No limits on listing or access. Get
+              all the benefits of the premium plan and more...
+            </p>
+            <a href="#" class="btn btn-outline-light w-100">Contact Us</a>
+            <a href="#" class="start-trial">Start Free Trial</a>
+          </div>
+        </div>
+
+        <a href="#" class="btn1">More Detalis</a>
+      </div>
+    </section>
+
+    <!-- ++++=====================+++ 
+    Compare All Plan Features section
+    ++++=====================+++ -->
+
+    <section class="compare-all-plan bg-white">
+      <div class="our-heading">
+        <h2><strong>Compare</strong> All Plan Features</h2>
+        <p>
+          Our flexible pricing plans are designed to grow with your business.
+          Whether you're a small retailer or a large enterprise, we have a plan
+          that fits your needs and budget.
+        </p>
+      </div>
+
+      <div class="table">
+        <table class="table pricing-table text-center align-middle">
+          <thead>
+            <tr>
+              <th>Plan Features</th>
+              <th>
+                Basic Plan<br />
+                <button class="btn">Select Premium</button>
+              </th>
+              <th class="most-popular">
+                <div class="badge most-btn mb-2 w-100">Most Popular</div>
+                <br />
+                Core Plan<br />
+                <button class="btn btn-primary mt-2">Select Core</button>
+              </th>
+              <th>
+                Premium Plan<br />
+                <button class="btn btn-outline-primary mt-2">
+                  Select Premium
+                </button>
+              </th>
+              <th>
+                Unlimited Plan<br />
+                <button class="btn btn-outline-primary mt-2">Contact us</button>
+              </th>
+            </tr>
+          </thead>
+
+          <div class="small-device">
+            <button
+              class="tab-btn w-25 btn1 active"
+              onclick="showColumn(1, this)"
+            >
+              core
+            </button>
+            <button class="tab-btn w-25" onclick="showColumn(2, this)">
+              core
+            </button>
+            <button class="tab-btn w-25" onclick="showColumn(3, this)">
+              premium
+            </button>
+            <button
+              class="tab-btn"
+              style="width: 23%"
+              onclick="showColumn(4, this)"
+            >
+              unlimited
+            </button>
+          </div>
+
+          <tbody class="tab-content">
+            <tr class="thead">
+              <td>Plan Features</td>
+              <td>£349/Mo</td>
+            </tr>
+            <tr class="thead1 core">
+              <td>Plan Features</td>
+              <td>£999/Mo</td>
+            </tr>
+            <tr class="thead2">
+              <td>Plan Features</td>
+              <td>Let's talk!</td>
+            </tr>
+            <tr class="thead3">
+              <td>Plan Features</td>
+              <td>Let's talk!</td>
+            </tr>
+            <tr>
+              <td>
+                Create and operate your independent ecommerce store with out
+                tailormade storefront designs & using readymade APIs with
+                development support
+              </td>
+              <td><i class="fa-solid fa-check"></i></td>
+              <td id="most-popular third-td">
+                <i class="fa-solid fa-check"></i>
+              </td>
+              <td id="forth-td"><i class="fa-solid fa-check"></i></td>
+              <td id="five-td"><i class="fa-solid fa-check"></i></td>
+            </tr>
+            <tr>
+              <td>
+                Powerful backend with inbuilt APIs powered by Decorait's AI
+                engine to operate your webstore
+              </td>
+              <td><i class="fa-solid fa-check"></i></td>
+              <td><i class="fa-solid fa-check"></i></td>
+              <td><i class="fa-solid fa-check"></i></td>
+              <td><i class="fa-solid fa-check"></i></td>
+            </tr>
+            <tr>
+              <td>
+                Product Information & images pre-populated, curated and verified
+                from Brands directly
+              </td>
+              <td><i class="fa-solid fa-check"></i></td>
+              <td><i class="fa-solid fa-check"></i></td>
+              <td><i class="fa-solid fa-check"></i></td>
+              <td><i class="fa-solid fa-check"></i></td>
+            </tr>
+            <tr>
+              <td>Access to Product Data</td>
+              <td>500 SKUs</td>
+              <td>1000 SKUs</td>
+              <td>5000 SKUs</td>
+              <td>Unlimited</td>
+            </tr>
+            <tr>
+              <td>Access to Premium Brands</td>
+              <td>-</td>
+              <td>-</td>
+              <td><i class="fa-solid fa-check"></i></td>
+              <td><i class="fa-solid fa-check"></i></td>
+            </tr>
+
+            <tr>
+              <td>
+                Access to collaborative multi-user SAAS plaform handling price
+                negotiation for B2B sales pipeline
+              </td>
+              <td>£2500 pm</td>
+              <td>£5000 pm</td>
+              <td>£50000 pm</td>
+              <td>Unlimited</td>
+            </tr>
+
+            <tr>
+              <td>
+                One-to-one consultation to help you make the most of your
+                Decorait storefront
+              </td>
+              <td>-</td>
+              <td>-</td>
+              <td><i class="fa-solid fa-check"></i></td>
+              <td><i class="fa-solid fa-check"></i></td>
+            </tr>
+
+            <tr>
+              <td>
+                SEO-optimised META data & integrated smart visual search to
+                boost website on search engine platforms
+              </td>
+              <td><i class="fa-solid fa-check"></i></td>
+              <td><i class="fa-solid fa-check"></i></td>
+              <td><i class="fa-solid fa-check"></i></td>
+              <td><i class="fa-solid fa-check"></i></td>
+            </tr>
+
+            <tr>
+              <td>
+                AI-driven search functionality and recommendation engine to help
+                with discovery
+              </td>
+              <td><i class="fa-solid fa-check"></i></td>
+              <td><i class="fa-solid fa-check"></i></td>
+              <td><i class="fa-solid fa-check"></i></td>
+              <td><i class="fa-solid fa-check"></i></td>
+            </tr>
+
+            <tr>
+              <td>Product descriptions ready to go</td>
+              <td><i class="fa-solid fa-check"></i></td>
+              <td><i class="fa-solid fa-check"></i></td>
+              <td><i class="fa-solid fa-check"></i></td>
+              <td><i class="fa-solid fa-check"></i></td>
+            </tr>
+
+            <tr>
+              <td>Up-to-date trade prices</td>
+              <td><i class="fa-solid fa-check"></i></td>
+              <td><i class="fa-solid fa-check"></i></td>
+              <td><i class="fa-solid fa-check"></i></td>
+              <td><i class="fa-solid fa-check"></i></td>
+            </tr>
+
+            <tr>
+              <td>
+                Attractive high-resolution product images for entire catalogue
+              </td>
+              <td><i class="fa-solid fa-check"></i></td>
+              <td><i class="fa-solid fa-check"></i></td>
+              <td><i class="fa-solid fa-check"></i></td>
+              <td><i class="fa-solid fa-check"></i></td>
+            </tr>
+
+            <tr>
+              <td>Customisable Metadata for all listings</td>
+              <td><i class="fa-solid fa-check"></i></td>
+              <td><i class="fa-solid fa-check"></i></td>
+              <td><i class="fa-solid fa-check"></i></td>
+              <td><i class="fa-solid fa-check"></i></td>
+            </tr>
+
+            <tr>
+              <td>Website hosting included (excluding domain acquisition)</td>
+              <td><i class="fa-solid fa-check"></i></td>
+              <td><i class="fa-solid fa-check"></i></td>
+              <td><i class="fa-solid fa-check"></i></td>
+              <td><i class="fa-solid fa-check"></i></td>
+            </tr>
+
+            <tr>
+              <td>Retail management: Fully customisable stock information</td>
+              <td><i class="fa-solid fa-check"></i></td>
+              <td><i class="fa-solid fa-check"></i></td>
+              <td><i class="fa-solid fa-check"></i></td>
+              <td><i class="fa-solid fa-check"></i></td>
+            </tr>
+
+            <tr>
+              <td>
+                Retail management: Tools to customise your store catalogue
+              </td>
+              <td><i class="fa-solid fa-check"></i></td>
+              <td><i class="fa-solid fa-check"></i></td>
+              <td><i class="fa-solid fa-check"></i></td>
+              <td><i class="fa-solid fa-check"></i></td>
+            </tr>
+
+            <tr>
+              <td>Retail management: Tools to manage pricing and discounts</td>
+              <td><i class="fa-solid fa-check"></i></td>
+              <td><i class="fa-solid fa-check"></i></td>
+              <td><i class="fa-solid fa-check"></i></td>
+              <td><i class="fa-solid fa-check"></i></td>
+            </tr>
+
+            <tr>
+              <td>
+                Easy-to-use order management interface for stock inventory,
+                payments tracking sales & deliveries
+              </td>
+              <td><i class="fa-solid fa-check"></i></td>
+              <td><i class="fa-solid fa-check"></i></td>
+              <td><i class="fa-solid fa-check"></i></td>
+              <td><i class="fa-solid fa-check"></i></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ++++=====================+++ 
+    Decorait TRADE section
+    ++++=====================+++ -->
+
+    <section class="create-acount-banner">
+      <div class="our-heading">
+        <h2>Decorait TRADE</h2>
+        <p>
+          Set up your furniture eCommerce business and easy-to-browse catalogues
+          powered by an AI backend and well-designed storefront. For a limited
+          time only, Decorait is offering furniture and decor retailers a free
+          trial of the platform. Experience the value for yourself. Don’t miss
+          out! <strong>Test Drive Decorait with a FREE 30-day Trial.</strong>
+        </p>
+        <div class="social-links">
+          <button class="py-2">Get Started</button>
+        </div>
+        <a href="">Talk to Sales</a>
+      </div>
+    </section>
+
+    <!-- ++++=====================+++ 
+     Footer section
+    ++++=====================+++ -->
+
+    <section class="footer">
+      <div
+        class="footer-main d-flex justify-content-between align-items-center flex-wrap gap-3"
+      >
+        <div class="footer-logo">
+          <img src="Images/logo.svg" class="w-100 h-auto img-fluid" alt="" />
+        </div>
+        <div class="footer-link d-flex text-white gap-4 justify-content-center">
+          <a>Register</a>
+          <a>For Interior Designers</a>
+          <a>For Retailers</a>
+          <a>For Brands</a>
+        </div>
+        <div class="social-links d-flex justify-content-center gap-4">
+          <img src="Images/Social_Media/facebook.svg" alt="" />
+          <img src="Images/Social_Media/twitter.svg" alt="" />
+          <img src="Images/Social_Media/instagram.svg" alt="" />
+          <img src="Images/Social_Media/linkedin.svg" alt="" />
+        </div>
+      </div>
+      <p class="copyrights">Copyright © 2024 Decorait | All Rights Reserved</p>
+    </section>
+
+    <!-- +++++=======================================
+       Background Animation section
+    =======================================+++++ -->
+    <section class="design"></section>
+
+    <script>
+      function openMenu() {
+        document.getElementById("sideMenu").style.left = "0";
+        document.getElementById("overlay").classList.add("active");
+      }
+      function closeMenu() {
+        document.getElementById("sideMenu").style.left = "-360px";
+        document.getElementById("overlay").classList.remove("active");
+      }
+
+      // search model
+
+      function openSearchModal() {
+        document.getElementById("searchModal").style.display = "flex";
+      }
+
+      function closeSearchModal() {
+        document.getElementById("searchModal").style.display = "none";
+      }
+
+      // read more functionality in about project1
+
+      function toggleText(button) {
+        const parent = button.closest("p");
+        const dots = parent.querySelector(".dots");
+        const moreText = parent.querySelector(".more");
+
+        if (
+          moreText.style.display === "none" ||
+          moreText.style.display === ""
+        ) {
+          moreText.style.display = "inline";
+          dots.style.display = "none";
+          button.textContent = "Read Less";
+        } else {
+          moreText.style.display = "none";
+          dots.style.display = "inline";
+          button.textContent = "Read More";
+        }
+      }
+      window.onload = function () {
+        document.querySelectorAll(".more").forEach((el) => {
+          el.style.display = "none";
+        });
+      };
+
+      //   Registration Form validation
+
+      (() => {
+        "use strict";
+        const forms = document.querySelectorAll(".needs-validation");
+        Array.from(forms).forEach((form) => {
+          form.addEventListener(
+            "submit",
+            (event) => {
+              if (!form.checkValidity()) {
+                event.preventDefault();
+                event.stopPropagation();
+              }
+              form.classList.add("was-validated");
+            },
+            false
+          );
+        });
+      })();
+
+      // Compare All Plan Features js
+
+      function showColumn(index, btn) {
+        // Step 1: Remove active class from all buttons
+        document
+          .querySelectorAll(".tab-btn")
+          .forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+
+        // Step 2: Hide all TDs in columns 2 to 5 (your plan columns)
+        for (let i = 2; i <= 5; i++) {
+          document
+            .querySelectorAll(
+              `.pricing-table td:nth-child(${i}), .pricing-table th:nth-child(${i})`
+            )
+            .forEach((cell) => (cell.style.display = "none"));
+        }
+
+        // Step 3: Show only the selected column
+        document
+          .querySelectorAll(
+            `.pricing-table td:nth-child(${
+              index + 1
+            }), .pricing-table th:nth-child(${index + 1})`
+          )
+          .forEach((cell) => (cell.style.display = "table-cell"));
+      }
+    </script>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-j1CDi7MgGQ12Z7Qab0qlWQ/Qqz24Gc6BM0thvEMVjHnfYGF0rmFCozFSxQBxwHKO"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

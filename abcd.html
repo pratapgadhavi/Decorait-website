@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Split Screen with Percent Labels</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        height: 100%;
+        overflow: hidden;
+        font-family: "Segoe UI", sans-serif;
+      }
+
+      .container {
+        position: relative;
+        width: 100%;
+        height: 100vh;
+        overflow: hidden;
+      }
+
+      .img {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        top: 0;
+        left: 0;
+      }
+
+      .left {
+        z-index: 2;
+        clip-path: inset(0 50% 0 0);
+      }
+
+      .right {
+        z-index: 1;
+      }
+
+      .divider {
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        width: 4px;
+        left: 50%;
+        cursor: ew-resize;
+        z-index: 3;
+      }
+
+      .label {
+        position: absolute;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        background: rgba(255, 255, 255, 0.8);
+        border-radius: 10px;
+        padding: 10px 15px;
+        z-index: 5;
+        font-weight: bold;
+      }
+
+      .label-left {
+        top: 20px;
+        left: 20px;
+      }
+
+      .label-right {
+        top: 20px;
+        right: 20px;
+        flex-direction: row-reverse;
+      }
+
+      .circle-percent {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        background: conic-gradient(#6366f1 0% 50%, #ddd 50% 100%);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #000;
+        font-size: 14px;
+        font-weight: bold;
+      }
+
+      .confirm-btn {
+        position: absolute;
+        bottom: 30px;
+        left: 50%;
+        transform: translateX(-50%);
+        background: linear-gradient(to right, #6366f1, #06b6d4);
+        color: #fff;
+        border: none;
+        border-radius: 30px;
+        padding: 12px 30px;
+        font-size: 16px;
+        font-weight: 600;
+        cursor: pointer;
+        z-index: 5;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container" id="container">
+      <!-- Background images -->
+      <img src="Images/For-Interior-Designers-page/shop_by_Styles/1.jpg" class="img right" alt="Right" />
+      <img src="Images/For-Interior-Designers-page/shop_by_Styles/2.jpg" class="img left" id="leftImage" alt="Left" />
+
+      <!-- Top left label -->
+      <div class="label label-left">
+        <div class="circle-percent" id="leftPercent">50%</div>
+        Art Deco
+      </div>
+
+      <!-- Top right label -->
+      <div class="label label-right">
+        <div class="circle-percent" id="rightPercent">50%</div>
+        Designer Minimalist
+      </div>
+
+      <!-- Draggable divider -->
+      <div class="divider" id="divider"></div>
+
+      <!-- Confirm Button -->
+      <button class="confirm-btn">Confirm</button>
+    </div>
+
+    <script>
+      const container = document.getElementById("container");
+      const divider = document.getElementById("divider");
+      const leftImage = document.getElementById("leftImage");
+      const leftPercent = document.getElementById("leftPercent");
+      const rightPercent = document.getElementById("rightPercent");
+
+      let isDragging = false;
+
+      function updateSplit(clientX) {
+        const rect = container.getBoundingClientRect();
+        let x = clientX - rect.left;
+        x = Math.max(0, Math.min(x, rect.width));
+
+        const percent = (x / rect.width) * 100;
+
+        // Update mask and divider
+        leftImage.style.clipPath = `inset(0 ${100 - percent}% 0 0)`;
+        divider.style.left = `${percent}%`;
+
+        // Update percentages
+        leftPercent.textContent = `${Math.round(percent)}%`;
+        rightPercent.textContent = `${Math.round(100 - percent)}%`;
+
+        // Update circular progress (conic-gradient)
+        leftPercent.style.background = `conic-gradient(#6366f1 0% ${percent}%, #ddd ${percent}% 100%)`;
+        rightPercent.style.background = `conic-gradient(#6366f1 0% ${
+          100 - percent
+        }%, #ddd ${100 - percent}% 100%)`;
+      }
+
+      // Mouse events
+      divider.addEventListener("mousedown", () => (isDragging = true));
+      document.addEventListener("mouseup", () => (isDragging = false));
+      document.addEventListener("mousemove", (e) => {
+        if (isDragging) updateSplit(e.clientX);
+      });
+
+      // Touch events
+      divider.addEventListener("touchstart", () => (isDragging = true));
+      document.addEventListener("touchend", () => (isDragging = false));
+      document.addEventListener("touchmove", (e) => {
+        if (isDragging) updateSplit(e.touches[0].clientX);
+      });
+    </script>
+  </body>
+</html>

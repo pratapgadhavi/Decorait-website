@@ -1,0 +1,1065 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Decorait</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-4Q6Gf2aSP4eDXB8Miphtr37CMZZQ5oXLH2yaXMJ2w8e2ZtHTl7GptT4jmndRuHDT"
+      crossorigin="anonymous"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="icon" href="Images/fabicon.png" type="image/png" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- +++++=======================================
+       Header section
+    =======================================+++++ -->
+
+    <section class="Header-section">
+      <!-- Navbar -->
+      <nav class="navbar navbar1 navbar-expand navbar-light px-4 fixed-top">
+        <div class="container-fluid">
+          <!-- Mobile Menu Button -->
+          <button class="btn d-lg-none" onclick="openMenu()">
+            <i class="fas fa-bars"></i>
+          </button>
+
+          <!-- Logo -->
+          <a class="navbar-brand d-flex align-items-center" href="index.html">
+            <img
+              src="Images/logo.svg"
+              alt="Logo"
+              class="img-fluid"
+              style="width: 168px"
+            />
+          </a>
+
+          <!-- Center Nav Links (desktop only) -->
+          <div class="collapse navbar-collapse d-flex justify-content-center">
+            <ul class="navbar-nav d-none d-lg-flex text-uppercase">
+              <li class="nav-item">
+                <a
+                  class="nav-link text-white pe-3"
+                  href="retail-with-decorait.html"
+                  >Decorait TRADE
+                </a>
+                <ul class="submenu">
+                  <li><a href="retail-with-decorait.html">For Retailers</a></li>
+                  <hr class="text-white" />
+                  <li><a href="#">For Distributors</a></li>
+                </ul>
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link text-white pe-3"
+                  href="for-interiordesigners.html"
+                  >Decorait PRO</a
+                >
+                <ul class="submenu">
+                  <li><a href="for-interiordesigners.html">For Brands</a></li>
+                  <hr class="text-white" />
+                  <li>
+                    <a href="for-interiordesigners.html"
+                      >For Interior Designers</a
+                    >
+                  </li>
+                  <hr class="text-white" />
+                  <li>
+                    <a href="for-interiordesigners.html">For Customers</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-white pe-3" href="privacy-policy.html"
+                  >Pricing
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-white pe-3" href="register-client.html"
+                  >Register Now</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Right Icons -->
+          <div class="nav-icons d-flex align-items-center gap-4">
+            <button class="btn text-capitalize text-white d-none d-xl-block">
+              start free trial
+            </button>
+            <img
+              src="Images/searchicon.svg"
+              onclick="openSearchModal()"
+              alt=""
+            />
+            <div class="modal" id="searchModal">
+              <div class="modal-content z-3">
+                <input type="text" placeholder="What are you loking for?" />
+                <button class="close-btn" onclick="closeSearchModal()">
+                  <img src="Images/icon-cancel.svg" alt="" />
+                </button>
+              </div>
+            </div>
+            <img src="Images/account.svg" alt="" />
+          </div>
+        </div>
+      </nav>
+
+      <!-- Side Menu (for tablet & mobile) -->
+      <div id="sideMenu">
+        <div class="d-flex justify-content-between align-items-center">
+          <p
+            class="text-capitalize fw-normal fs-4 pb-3"
+            style="border-bottom: 1px solid #ddd; width: 100%; color: white"
+          >
+            <img
+              src="Images/profile.jpeg"
+              class="img-fluid"
+              style="border-radius: 50%; width: 10%; margin-left: 13px"
+              alt=""
+            />
+            Log in
+          </p>
+          <a href="#" onclick="closeMenu()" class="close"
+            ><i class="fa-solid fa-xmark" style="font-size: 25px"></i
+          ></a>
+        </div>
+        <a href="retail-with-decorait.html" class="text-uppercase"
+          >Decorait TRADE
+        </a>
+        <a href="for-interiordesigners.html" class="text-uppercase"
+          >Decorait PRO
+        </a>
+        <a href="privacy-policy.html" class="text-uppercase">Pricing</a>
+        <a href="register-client.html" class="text-uppercase"> Register Now</a>
+      </div>
+
+      <!-- Overlay -->
+      <div class="overlay" id="overlay" onclick="closeMenu()"></div>
+    </section>
+
+    <!-- +++++=======================================
+       For Interior Designers page 
+    =======================================+++++ -->
+
+    <!-- +++++=======================================
+       Hero section
+    =======================================+++++ -->
+    <section class="hero-video">
+      <video
+        src="Images/For-Interior-Designers-page/hero-section/DecoraitPRO_+H2-Banner-Final-Video.mp4"
+        loop
+        controls
+        autoplay
+        muted
+        style="margin-bottom: -130px !important"
+      ></video>
+    </section>
+
+    <!-- ++++=====================+++
+          Trusted by companies section 
+    ++++=====================+++ -->
+
+    <section class="our-companies pt-5">
+      <div class="our-heading">
+        <h2>Brands Associated <strong> with us </strong></h2>
+        <p>
+          Give your clients custom catalogues drawn across premium brands and
+          retailers, with products and offers they’ll find hard to refuse!
+        </p>
+      </div>
+
+      <div class="logo-slider-wrapper">
+        <div class="logo-slider-track">
+          <!-- Logos repeated twice for seamless looping -->
+          <img src="Images/our-companies/1.png" alt="Logo" />
+          <img src="Images/our-companies/2.png" alt="Logo" />
+          <img src="Images/our-companies/3.png" alt="Logo" />
+          <img src="Images/our-companies/4.png" alt="Logo" />
+          <img src="Images/our-companies/5.png" alt="Logo" />
+
+          <img src="Images/our-companies/1.png" alt="Logo" />
+          <img src="Images/our-companies/2.png" alt="Logo" />
+          <img src="Images/our-companies/3.png" alt="Logo" />
+          <img src="Images/our-companies/4.png" alt="Logo" />
+          <img src="Images/our-companies/5.png" alt="Logo" />
+          <img src="Images/our-companies/1.png" alt="Logo" />
+          <img src="Images/our-companies/3.png" alt="Logo" />
+
+          <img src="Images/our-companies/4.png" alt="Logo" />
+          <img src="Images/our-companies/5.png" alt="Logo" />
+          <img src="Images/our-companies/1.png" alt="Logo" />
+          <img src="Images/our-companies/3.png" alt="Logo" />
+          <img src="Images/our-companies/4.png" alt="Logo" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ++++=====================+++ 
+     Dear, Interior-designers section
+    ++++=====================+++ -->
+
+    <section class="social-media bg-white" id="social-media">
+      <div class="our-heading">
+        <h2>Dear,<strong>Interior-designers</strong></h2>
+        <p>
+          If you’re ready to discover hundreds of brands and thousands of new
+          products that designers and clients love, strap in - you’re in for the
+          ride of a lifetime! If this feels like something that might change the
+          way you work - ease up your day, allow you to focus more on the design
+          end of things, or just make the back-end of the design process more
+          organised, you’re right.
+          <strong
+            >Join the revolution that’s set to take the world of design by
+            storm!</strong
+          >
+        </p>
+      </div>
+
+      <div class="gallery-scroll">
+        <div class="gallery">
+          <div class="gallery-img">
+            <img
+              src="Images/For-Interior-Designers-page/Interior-designers/image1.jpg"
+              alt=""
+            />
+          </div>
+          <div class="gallery-img">
+            <img
+              src="Images/For-Interior-Designers-page/Interior-designers/image2.jpg"
+              alt=""
+            />
+          </div>
+          <div class="gallery-img">
+            <img
+              src="Images/For-Interior-Designers-page/Interior-designers/image3.jpg"
+              alt=""
+            />
+          </div>
+          <div class="gallery-img">
+            <img
+              src="Images/For-Interior-Designers-page/Interior-designers/image4.jpg"
+              alt=""
+            />
+          </div>
+          <div class="gallery-img">
+            <img
+              src="Images/For-Interior-Designers-page/Interior-designers/image5.jpg"
+              alt=""
+            />
+          </div>
+          <div class="gallery-img">
+            <img
+              src="Images/For-Interior-Designers-page/Interior-designers/image6.jpg"
+              alt=""
+            />
+          </div>
+
+          <div class="gallery-img">
+            <img
+              src="Images/For-Interior-Designers-page/Interior-designers/image7.jpg"
+              alt=""
+            />
+          </div>
+
+          <div class="gallery-img">
+            <img
+              src="Images/For-Interior-Designers-page/Interior-designers/image1.jpg"
+              alt=""
+            />
+          </div>
+          <div class="gallery-img">
+            <img
+              src="Images/For-Interior-Designers-page/Interior-designers/image2.jpg"
+              alt=""
+            />
+          </div>
+          <div class="gallery-img">
+            <img
+              src="Images/For-Interior-Designers-page/Interior-designers/image3.jpg"
+              alt=""
+            />
+          </div>
+          <div class="gallery-img">
+            <img
+              src="Images/For-Interior-Designers-page/Interior-designers/image4.jpg"
+              alt=""
+            />
+          </div>
+          <div class="gallery-img">
+            <img
+              src="Images/For-Interior-Designers-page/Interior-designers/image5.jpg"
+              alt=""
+            />
+          </div>
+          <div class="gallery-img">
+            <img
+              src="Images/For-Interior-Designers-page/Interior-designers/image6.jpg"
+              alt=""
+            />
+          </div>
+
+          <div class="gallery-img">
+            <img
+              src="Images/For-Interior-Designers-page/Interior-designers/image7.jpg"
+              alt=""
+            />
+          </div>
+
+          <div class="gallery-img">
+            <img
+              src="Images/For-Interior-Designers-page/Interior-designers/image1.jpg"
+              alt=""
+            />
+          </div>
+          <div class="gallery-img">
+            <img
+              src="Images/For-Interior-Designers-page/Interior-designers/image2.jpg"
+              alt=""
+            />
+          </div>
+          <div class="gallery-img">
+            <img
+              src="Images/For-Interior-Designers-page/Interior-designers/image3.jpg"
+              alt=""
+            />
+          </div>
+          <div class="gallery-img">
+            <img
+              src="Images/For-Interior-Designers-page/Interior-designers/image4.jpg"
+              alt=""
+            />
+          </div>
+          <div class="gallery-img">
+            <img
+              src="Images/For-Interior-Designers-page/Interior-designers/image5.jpg"
+              alt=""
+            />
+          </div>
+        </div>
+      </div>
+      <button class="btn">Get Started</button>
+    </section>
+
+    <!-- ++++=====================+++
+     Shop by Style section
+    ++++=====================+++  -->
+
+    <section
+      class="Shop-by-Style bg-white"
+      style="border-top: 1px solid rgb(201, 191, 191)"
+      id="Shop-by-Style"
+    >
+      <div class="our-heading">
+        <h2>Shop by <strong> Style</strong></h2>
+        <p>
+          Select the combination of design styles that best suit your
+          profile/your client’s profile to the left and right of the image
+          below. Move the slider in the middle of the image to adjust the
+          percentage split between the 2 styles.
+        </p>
+      </div>
+
+      <div class="nav-tabs-scroll">
+        <div id="scroll-container">
+          <div class="style-card">
+            <img
+              src="Images/For-Interior-Designers-page/shop_by_Styles/1.jpg"
+              alt="img-1"
+              data-side="left"
+              data-target="Images/For-Interior-Designers-page/shop_by_Styles/1.jpg"
+              class="thumb"
+            />
+          </div>
+
+          <div class="style-card">
+            <img
+              src="Images/For-Interior-Designers-page/shop_by_Styles/2.jpg"
+              alt="img-2"
+              data-side="left"
+              data-target="Images/For-Interior-Designers-page/shop_by_Styles/2.jpg"
+              class="thumb active"
+            />
+          </div>
+
+          <div class="style-card">
+            <img
+              src="Images/For-Interior-Designers-page/shop_by_Styles/3.jpg"
+              alt="img-3"
+              data-side="left"
+              data-target="Images/For-Interior-Designers-page/shop_by_Styles/3.jpg"
+              class="thumb"
+            />
+          </div>
+
+          <div class="style-card">
+            <img
+              src="Images/For-Interior-Designers-page/shop_by_Styles/4.jpg"
+              alt="img-4"
+              data-side="left"
+              data-target="Images/For-Interior-Designers-page/shop_by_Styles/4.jpg"
+              class="thumb"
+            />
+          </div>
+
+          <div class="style-card">
+            <img
+              src="Images/For-Interior-Designers-page/shop_by_Styles/5.jpg"
+              alt="img-5"
+              data-side="left"
+              data-target="Images/For-Interior-Designers-page/shop_by_Styles/5.jpg"
+              class="thumb"
+            />
+          </div>
+
+          <div class="style-card">
+            <img
+              src="Images/For-Interior-Designers-page/shop_by_Styles/6.jpg"
+              alt="img-6"
+              data-side="left"
+              data-target="Images/For-Interior-Designers-page/shop_by_Styles/6.jpg"
+              class="thumb"
+            />
+          </div>
+
+          <div class="style-card">
+            <img
+              src="Images/For-Interior-Designers-page/shop_by_Styles/7.jpg"
+              alt="img-6"
+              data-side="left"
+              data-target="Images/For-Interior-Designers-page/shop_by_Styles/7.jpg"
+              class="thumb"
+            />
+          </div>
+
+          <div class="style-card">
+            <img
+              src="Images/For-Interior-Designers-page/shop_by_Styles/8.jpg"
+              alt="img-6"
+              data-side="left"
+              data-target="Images/For-Interior-Designers-page/shop_by_Styles/8.jpg"
+              class="thumb"
+            />
+          </div>
+
+          <div class="style-card">
+            <img
+              src="Images/For-Interior-Designers-page/shop_by_Styles/10.jpg"
+              alt="img-6"
+              data-side="left"
+              data-target="Images/For-Interior-Designers-page/shop_by_Styles/10.jpg"
+              class="thumb"
+            />
+          </div>
+        </div>
+
+        <div id="scroll-container">
+          <div class="style-card">
+            <img
+              src="Images/For-Interior-Designers-page/shop_by_Styles/1.jpg"
+              alt="img-1"
+              data-side="right"
+              data-target="Images/For-Interior-Designers-page/shop_by_Styles/1.jpg"
+              class="thumb active"
+            />
+          </div>
+
+          <div class="style-card">
+            <img
+              src="Images/For-Interior-Designers-page/shop_by_Styles/2.jpg"
+              alt="img-2"
+              data-side="right"
+              data-target="Images/For-Interior-Designers-page/shop_by_Styles/2.jpg"
+              class="thumb"
+            />
+          </div>
+
+          <div class="style-card">
+            <img
+              src="Images/For-Interior-Designers-page/shop_by_Styles/3.jpg"
+              alt="img-3"
+              data-side="right"
+              data-target="Images/For-Interior-Designers-page/shop_by_Styles/3.jpg"
+              class="thumb"
+            />
+          </div>
+
+          <div class="style-card">
+            <img
+              src="Images/For-Interior-Designers-page/shop_by_Styles/4.jpg"
+              alt="img-4"
+              data-side="right"
+              data-target="Images/For-Interior-Designers-page/shop_by_Styles/4.jpg"
+              class="thumb"
+            />
+          </div>
+
+          <div class="style-card">
+            <img
+              src="Images/For-Interior-Designers-page/shop_by_Styles/5.jpg"
+              alt="img-5"
+              data-side="right"
+              data-target="Images/For-Interior-Designers-page/shop_by_Styles/5.jpg"
+              class="thumb"
+            />
+          </div>
+
+          <div class="style-card">
+            <img
+              src="Images/For-Interior-Designers-page/shop_by_Styles/6.jpg"
+              alt="img-6"
+              data-side="right"
+              data-target="Images/For-Interior-Designers-page/shop_by_Styles/6.jpg"
+              class="thumb"
+            />
+          </div>
+
+          <div class="style-card">
+            <img
+              src="Images/For-Interior-Designers-page/shop_by_Styles/7.jpg"
+              alt="img-6"
+              data-side="right"
+              data-target="Images/For-Interior-Designers-page/shop_by_Styles/7.jpg"
+              class="thumb"
+            />
+          </div>
+
+          <div class="style-card">
+            <img
+              src="Images/For-Interior-Designers-page/shop_by_Styles/8.jpg"
+              alt="img-6"
+              data-side="right"
+              data-target="Images/For-Interior-Designers-page/shop_by_Styles/8.jpg"
+              class="thumb"
+            />
+          </div>
+
+          <div class="style-card">
+            <img
+              src="Images/For-Interior-Designers-page/shop_by_Styles/10.jpg"
+              alt="img-6"
+              data-side="right"
+              data-target="Images/For-Interior-Designers-page/shop_by_Styles/10.jpg"
+              class="thumb"
+            />
+          </div>
+        </div>
+      </div>
+
+      <div class="container1" id="container">
+        <!-- Background images -->
+        <img
+          src="Images/For-Interior-Designers-page/shop_by_Styles/1.jpg"
+          class="img right"
+          alt="Right"
+        />
+        <img
+          src="Images/For-Interior-Designers-page/shop_by_Styles/2.jpg"
+          class="img left"
+          id="leftImage"
+          alt="Left"
+        />
+
+        <!-- Top left label -->
+        <div class="label label-left">
+          <div class="circle-percent" id="leftPercent">50%</div>
+          Art Deco
+        </div>
+
+        <!-- Top right label -->
+        <div class="label label-right">
+          <div class="circle-percent" id="rightPercent">50%</div>
+          Designer
+        </div>
+
+        <!-- Draggable divider -->
+        <div class="divider" id="divider">
+          <img
+            src="Images/For-Interior-Designers-page/shop_by_Styles/data.svg"
+            alt=""
+          />
+        </div>
+
+        <!-- Confirm Button -->
+        <button class="confirm-btn">Confirm</button>
+      </div>
+    </section>
+
+    <!-- ++++=====================+++
+     Customer Speak section
+    ++++=====================+++  -->
+
+    <section class="customer-speak-main">
+      <div class="our-heading">
+        <h2>Customer <strong> Speak</strong></h2>
+        <p>
+          Decorait serves a whole range of interior design clients - from
+          individual homes to B2B projects in Hospitality and Real Estate. Here
+          are some projects for which interior designers used Decorait to
+          deliver results and drive value in recent months.
+        </p>
+      </div>
+
+      <section class="testimonial-section">
+        <div class="container-fluid">
+          <div
+            id="carouselMultiCard"
+            class="carousel slide"
+            data-bs-ride="carousel"
+            data-bs-interval="5000"
+          >
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <div class="row g-4 justify-content-center">
+                  <!-- Card 1 -->
+                  <div class="col-md-6 col-lg-4">
+                    <div class="testimonial-card p-4">
+                      <div class="img-grid mb-3">
+                        <img
+                          src="Images/For-Interior-Designers-page/customer-speck/1.jpg"
+                          class="main-img"
+                          alt="Main"
+                        />
+                        <div class="thumbs">
+                          <img
+                            src="Images/For-Interior-Designers-page/customer-speck/2.jpg"
+                            alt=""
+                          />
+                          <img
+                            src="Images/For-Interior-Designers-page/customer-speck/3.jpg"
+                            alt=""
+                          />
+                        </div>
+                      </div>
+                      <div class="d-flex align-items-center mb-2">
+                        <img
+                          src="Images/profile.jpeg"
+                          class="rounded-circle me-2"
+                          width="40"
+                          height="40"
+                          alt=""
+                        />
+                        <strong>Interior Designer</strong>
+                      </div>
+                      <div class="text-warning mb-2">
+                        ★ ★ ★ ★ <span class="half-star">½</span>
+                      </div>
+                      <h5 class="fw-bold">The City Penthouse Project</h5>
+                      <p>
+                        Staying on top of the latest trends is key. Decorait
+                        helped me deliver a Designer Minimalist home.
+                      </p>
+                    </div>
+                  </div>
+
+                  <!-- Card 2 -->
+                  <div class="col-md-6 col-lg-4 d-none d-md-block">
+                    <div class="testimonial-card p-4">
+                      <div class="img-grid mb-3">
+                        <img
+                          src="Images/For-Interior-Designers-page/customer-speck/1.jpg"
+                          class="main-img"
+                          alt="Main"
+                        />
+                        <div class="thumbs">
+                          <img
+                            src="Images/For-Interior-Designers-page/customer-speck/2.jpg"
+                            alt=""
+                          />
+                          <img
+                            src="Images/For-Interior-Designers-page/customer-speck/3.jpg"
+                            alt=""
+                          />
+                        </div>
+                      </div>
+                      <div class="d-flex align-items-center mb-2">
+                        <img
+                          src="Images/profile.jpeg"
+                          class="rounded-circle me-2"
+                          width="40"
+                          height="40"
+                          alt=""
+                        />
+                        <strong>Client</strong>
+                      </div>
+                      <div class="text-warning mb-2">
+                        ★ ★ ★ ★ <span class="half-star">½</span>
+                      </div>
+                      <h5 class="fw-bold">The Weekend Home & The Cafe</h5>
+                      <p>
+                        Thanks to Decorait’s interface, I could juggle multiple
+                        catalogues tagged for each client.
+                      </p>
+                    </div>
+                  </div>
+
+                  <!-- Card 3 -->
+                  <div class="col-md-6 col-lg-4 d-none d-lg-block">
+                    <div class="testimonial-card p-4">
+                      <div class="img-grid mb-3">
+                        <img
+                          src="Images/For-Interior-Designers-page/customer-speck/1.jpg"
+                          class="main-img"
+                          alt="Main"
+                        />
+                        <div class="thumbs">
+                          <img
+                            src="Images/For-Interior-Designers-page/customer-speck/2.jpg"
+                            alt=""
+                          />
+                          <img
+                            src="Images/For-Interior-Designers-page/customer-speck/3.jpg"
+                            alt=""
+                          />
+                        </div>
+                      </div>
+                      <div class="d-flex align-items-center mb-2">
+                        <img
+                          src="Images/profile.jpeg"
+                          class="rounded-circle me-2"
+                          width="40"
+                          height="40"
+                          alt=""
+                        />
+                        <strong>Client</strong>
+                      </div>
+                      <div class="text-warning mb-2">
+                        ★ ★ ★ ★ <span class="half-star">½</span>
+                      </div>
+                      <h5 class="fw-bold">The Bistro Project</h5>
+                      <p>
+                        AI matchmaking and filtering made the process smooth,
+                        and I got great deals from retailers.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="carousel-item">
+                <div class="row g-4 justify-content-center">
+                  <!-- Card 1 -->
+                  <div class="col-md-6 col-lg-4">
+                    <div class="testimonial-card p-4">
+                      <div class="img-grid mb-3">
+                        <img
+                          src="Images/For-Interior-Designers-page/customer-speck/1.jpg"
+                          class="main-img"
+                          alt="Main"
+                        />
+                        <div class="thumbs">
+                          <img
+                            src="Images/For-Interior-Designers-page/customer-speck/2.jpg"
+                            alt=""
+                          />
+                          <img
+                            src="Images/For-Interior-Designers-page/customer-speck/3.jpg"
+                            alt=""
+                          />
+                        </div>
+                      </div>
+                      <div class="d-flex align-items-center mb-2">
+                        <img
+                          src="Images/profile.jpeg"
+                          class="rounded-circle me-2"
+                          width="40"
+                          height="40"
+                          alt=""
+                        />
+                        <strong>Interior Designer</strong>
+                      </div>
+                      <div class="text-warning mb-2">
+                        ★ ★ ★ ★ <span class="half-star">½</span>
+                      </div>
+                      <h5 class="fw-bold">The City Penthouse Project</h5>
+                      <p>
+                        Staying on top of the latest trends is key. Decorait
+                        helped me deliver a Designer Minimalist home.
+                      </p>
+                    </div>
+                  </div>
+
+                  <!-- Card 2 -->
+                  <div class="col-md-6 col-lg-4 d-none d-md-block">
+                    <div class="testimonial-card p-4">
+                      <div class="img-grid mb-3">
+                        <img
+                          src="Images/For-Interior-Designers-page/customer-speck/1.jpg"
+                          class="main-img"
+                          alt="Main"
+                        />
+                        <div class="thumbs">
+                          <img
+                            src="Images/For-Interior-Designers-page/customer-speck/2.jpg"
+                            alt=""
+                          />
+                          <img
+                            src="Images/For-Interior-Designers-page/customer-speck/3.jpg"
+                            alt=""
+                          />
+                        </div>
+                      </div>
+                      <div class="d-flex align-items-center mb-2">
+                        <img
+                          src="Images/profile.jpeg"
+                          class="rounded-circle me-2"
+                          width="40"
+                          height="40"
+                          alt=""
+                        />
+                        <strong>Client</strong>
+                      </div>
+                      <div class="text-warning mb-2">
+                        ★ ★ ★ ★ <span class="half-star">½</span>
+                      </div>
+                      <h5 class="fw-bold">The Weekend Home & The Cafe</h5>
+                      <p>
+                        Thanks to Decorait’s interface, I could juggle multiple
+                        catalogues tagged for each client.
+                      </p>
+                    </div>
+                  </div>
+
+                  <!-- Card 3 -->
+                  <div class="col-md-6 col-lg-4 d-none d-lg-block">
+                    <div class="testimonial-card p-4">
+                      <div class="img-grid mb-3">
+                        <img
+                          src="Images/For-Interior-Designers-page/customer-speck/1.jpg"
+                          class="main-img"
+                          alt="Main"
+                        />
+                        <div class="thumbs">
+                          <img
+                            src="Images/For-Interior-Designers-page/customer-speck/2.jpg"
+                            alt=""
+                          />
+                          <img
+                            src="Images/For-Interior-Designers-page/customer-speck/3.jpg"
+                            alt=""
+                          />
+                        </div>
+                      </div>
+                      <div class="d-flex align-items-center mb-2">
+                        <img
+                          src="Images/profile.jpeg"
+                          class="rounded-circle me-2"
+                          width="40"
+                          height="40"
+                          alt=""
+                        />
+                        <strong>Client</strong>
+                      </div>
+                      <div class="text-warning mb-2">
+                        ★ ★ ★ ★ <span class="half-star">½</span>
+                      </div>
+                      <h5 class="fw-bold">The Bistro Project</h5>
+                      <p>
+                        AI matchmaking and filtering made the process smooth,
+                        and I got great deals from retailers.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="carousel-indicators mt-4">
+              <button
+                type="button"
+                data-bs-target="#carouselMultiCard"
+                data-bs-slide-to="0"
+                class="active"
+              ></button>
+              <button
+                type="button"
+                data-bs-target="#carouselMultiCard"
+                data-bs-slide-to="1"
+              ></button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- ++++=====================+++ 
+    Decorait TRADE section
+    ++++=====================+++ -->
+
+    <section class="create-acount-banner">
+      <div class="our-heading">
+        <h2>Decorait TRADE</h2>
+        <p>
+          Set up your furniture eCommerce business and easy-to-browse catalogues
+          powered by an AI backend and well-designed storefront. For a limited
+          time only, Decorait is offering furniture and decor retailers a free
+          trial of the platform. Experience the value for yourself. Don’t miss
+          out! <strong>Test Drive Decorait with a FREE 30-day Trial.</strong>
+        </p>
+        <div class="social-links">
+          <button class="py-2">Get Started</button>
+        </div>
+        <a href="">Talk to Sales</a>
+      </div>
+    </section>
+
+    <!-- ++++=====================+++ 
+     Footer section
+    ++++=====================+++ -->
+
+    <section class="footer">
+      <div
+        class="footer-main d-flex justify-content-between align-items-center flex-wrap gap-3"
+      >
+        <div class="footer-logo">
+          <img src="Images/logo.svg" class="w-100 h-auto img-fluid" alt="" />
+        </div>
+        <div class="footer-link d-flex text-white gap-4 justify-content-center">
+          <a>Register</a>
+          <a>For Interior Designers</a>
+          <a>For Retailers</a>
+          <a>For Brands</a>
+        </div>
+        <div class="social-links d-flex justify-content-center gap-4">
+          <img src="Images/Social_Media/facebook.svg" alt="" />
+          <img src="Images/Social_Media/twitter.svg" alt="" />
+          <img src="Images/Social_Media/instagram.svg" alt="" />
+          <img src="Images/Social_Media/linkedin.svg" alt="" />
+        </div>
+      </div>
+      <p class="copyrights">Copyright © 2024 Decorait | All Rights Reserved</p>
+    </section>
+
+    <!-- +++++=======================================
+       Background Animation section
+    =======================================+++++ -->
+    <section class="design"></section>
+
+    <script>
+      // for mobile devices
+      function openMenu() {
+        document.getElementById("sideMenu").style.left = "0";
+        document.getElementById("overlay").classList.add("active");
+      }
+      function closeMenu() {
+        document.getElementById("sideMenu").style.left = "-360px";
+        document.getElementById("overlay").classList.remove("active");
+      }
+
+      // search model
+
+      function openSearchModal() {
+        document.getElementById("searchModal").style.display = "flex";
+      }
+
+      function closeSearchModal() {
+        document.getElementById("searchModal").style.display = "none";
+      }
+    </script>
+
+    <script name="shop-by-style">
+      //  Shope by style page js
+
+      const container = document.getElementById("container");
+      const divider = document.getElementById("divider");
+      const leftImage = document.getElementById("leftImage");
+      const leftPercent = document.getElementById("leftPercent");
+      const rightPercent = document.getElementById("rightPercent");
+
+      let isDragging = false;
+
+      function updateSplit(clientX) {
+        const rect = container.getBoundingClientRect();
+        let x = clientX - rect.left;
+        x = Math.max(0, Math.min(x, rect.width));
+
+        const percent = (x / rect.width) * 100;
+
+        // Update mask and divider
+        leftImage.style.clipPath = `inset(0 ${100 - percent}% 0 0)`;
+        divider.style.left = `${percent}%`;
+
+        // Update percentages
+        leftPercent.textContent = `${Math.round(percent)}%`;
+        rightPercent.textContent = `${Math.round(100 - percent)}%`;
+
+        // Update circular progress (conic-gradient)
+
+        leftPercent.style.background = `conic-gradient(#6366f1 0% ${percent}%, #ddd ${percent}% 100%)`;
+        rightPercent.style.background = `conic-gradient(#6366f1 0% ${
+          100 - percent
+        }%, #ddd ${100 - percent}% 100%)`;
+      }
+
+      // Mouse events
+      divider.addEventListener("mousedown", () => (isDragging = true));
+      document.addEventListener("mouseup", () => (isDragging = false));
+      document.addEventListener("mousemove", (e) => {
+        if (isDragging) updateSplit(e.clientX);
+      });
+
+      // Touch events
+      divider.addEventListener("touchstart", () => (isDragging = true));
+      document.addEventListener("touchend", () => (isDragging = false));
+      document.addEventListener("touchmove", (e) => {
+        if (isDragging) updateSplit(e.touches[0].clientX);
+      });
+
+      // next js code same
+
+      const allThumbs = document.querySelectorAll(".style-card img.thumb");
+      const left1Image = document.getElementById("leftImage");
+      const rightImage = document.querySelector(".img.right");
+
+      allThumbs.forEach((thumb) => {
+        thumb.addEventListener("click", () => {
+          const side = thumb.dataset.side;
+          const targetSrc = thumb.dataset.target;
+
+          if (side === "left") {
+            left1Image.src = targetSrc;
+
+            // Remove active from all left thumbs
+            document
+              .querySelectorAll('.thumb[data-side="left"]')
+              .forEach((img) => {
+                img.classList.remove("active");
+              });
+
+            thumb.classList.add("active");
+          }
+
+          if (side === "right") {
+            rightImage.src = targetSrc;
+
+            // Remove active from all right thumbs
+            document
+              .querySelectorAll('.thumb[data-side="right"]')
+              .forEach((img) => {
+                img.classList.remove("active");
+              });
+
+            thumb.classList.add("active");
+          }
+        });
+      });
+    </script>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-j1CDi7MgGQ12Z7Qab0qlWQ/Qqz24Gc6BM0thvEMVjHnfYGF0rmFCozFSxQBxwHKO"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
